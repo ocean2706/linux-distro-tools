@@ -1,6 +1,8 @@
 #####cat /etc/profile.d/99-history-timestamps.sh
 #!/bin/bash
 # Global history configuration: timestamps + persistence even on abrupt disconnects
+### should work on incus terminal for example
+
 # --- History behavior (put shopt early) ---
 shopt -s histappend          # append to history, don't overwrite on shell close
 shopt -u checkwinsize        # optional: update $LINES/$COLUMNS reliably
