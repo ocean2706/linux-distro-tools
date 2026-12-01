@@ -6,6 +6,7 @@ Even if ansible is stubborn to run in "modern" ssh setup ( no root access, no NO
 Then the ai gave me this ansible .yml for this prompt:can i deployit using ansible ?
 I have a list of servers where i must deploy it. 
 (Of course not the best prompt), with the result:
+```yml
 ---
 - name: Universal Firewall Hardening Playbook
   hosts: all
@@ -135,7 +136,7 @@ I have a list of servers where i must deploy it.
             state: reloaded
 
       when: ansible_os_family == "RedHat" and ansible_distribution_major_version|int >= 7
-
+```
 
 Not bad, but not what i intended: deploy the script
 Also, no ideea why the script is related to golden backup, i am sure is just a typo.
