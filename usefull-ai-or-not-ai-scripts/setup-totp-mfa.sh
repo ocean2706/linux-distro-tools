@@ -1,3 +1,6 @@
+Script to use TOTP inside linux terminal
+
+```bash
 #!/usr/bin/env bash
 #@version: 0.0.1 20261023
 #@changelog:
@@ -124,3 +127,5 @@ echo ""
 echo "3. ASCII QR Code for terminal scanning:"
 qrencode -t UTF8 "$OTP_URL"
 echo "=================================================================="
+
+```
