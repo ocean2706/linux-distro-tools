@@ -209,6 +209,14 @@ Create `push_script.yml` in the same directory where your script lives:
 ---
 
 ### Step 3: Run the Playbook
+#### Pro-Tip for Safety:
+
+If you want to test the script execution on a single server first before pushing it to the whole fleet, you can use Ansible's `--limit` flag:
+
+```bash
+ansible-playbook -i inventory.ini push_script.yml --limit server1
+
+```
 
 To execute the deployment across all servers simultaneously, run:
 
@@ -217,11 +225,4 @@ ansible-playbook -i inventory.ini push_script.yml
 
 ```
 
-### Pro-Tip for Safety:
 
-If you want to test the script execution on a single server first before pushing it to the whole fleet, you can use Ansible's `--limit` flag:
-
-```bash
-ansible-playbook -i inventory.ini push_script.yml --limit server1
-
-```
